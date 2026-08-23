@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Jordan Lacandula | AI Automation That Runs Your Busywork</title>
+<meta name="description" content="AI automation systems for busy businesses: support agents, lead qualification, appointment booking, document processing. Book a free scoping call." />
+<meta property="og:title" content="Jordan Lacandula | AI Automation That Runs Your Busywork" />
+<meta property="og:description" content="I install AI systems that answer customers, qualify leads, book appointments, and process documents — around the clock. Book a free scoping call." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://jordan.nekobiz.com/" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-930QGPRC27"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-930QGPRC27');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --bg: #070A0F;
+    --text: #EAF0FF;
+    --muted: rgba(234,240,255,0.65);
+    --border: rgba(255,255,255,0.08);
+    --accent: #6C7CFF;
+    --accent2: #00D4FF;
+    --panel: rgba(255,255,255,0.03);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    background:
+        radial-gradient(circle at 20% 0%, rgba(108,124,255,0.12), transparent 45%),
+        radial-gradient(circle at 80% 10%, rgba(0,212,255,0.10), transparent 45%),
+        var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 22px;
+}
+
+/* NAV */
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    background: rgba(7,10,15,0.75);
+    border-bottom: 1px solid var(--border);
+}
+.nav-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 14px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+.nav-brand {
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.4px;
+    text-decoration: none;
+    color: var(--text);
+    white-space: nowrap;
+}
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.nav-links a:not(.btn) {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 13.5px;
+    transition: color 0.15s ease;
+}
+.nav-links a:not(.btn):hover { color: var(--text); }
+
+/* HERO */
+.hero {
+    padding: 96px 0 64px;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+}
+
+h1 {
+    font-size: 52px;
+    line-height: 1.12;
+    letter-spacing: -1.5px;
+    font-weight: 800;
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+h1 .grad {
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.subtitle {
+    margin: 22px auto 0;
+    font-size: 17px;
+    color: var(--muted);
+    max-width: 700px;
+}
+
+.tag {
+    display: inline-block;
+    font-size: 12px;
+    padding: 6px 12px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    color: var(--muted);
+    margin-bottom: 24px;
+    background: var(--panel);
+    letter-spacing: 0.3px;
+}
+
+/* CTA */
+.cta {
+    margin-top: 32px;
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    text-decoration: none;
+    color: var(--text);
+    font-size: 14.5px;
+    font-weight: 600;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.btn.primary {
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    color: #04060a;
+    border: none;
+}
+.btn.primary:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(108,124,255,0.35); }
+.btn:hover { border-color: rgba(108,124,255,0.5); }
+
+.trust-row {
+    margin-top: 34px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px 28px;
+    font-size: 12.5px;
+    color: var(--muted);
+}
+.trust-row span::before {
+    content: "✓";
+    color: var(--accent2);
+    margin-right: 7px;
+}
+
+/* SECTIONS */
+.section {
+    margin-top: 84px;
+    scroll-margin-top: 80px;
+}
+
+.eyebrow {
+    font-size: 11.5px;
+    letter-spacing: 2.2px;
+    text-transform: uppercase;
+    color: var(--accent2);
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 30px;
+    letter-spacing: -0.6px;
+    margin-bottom: 10px;
+    font-weight: 750;
+}
+
+.section-intro {
+    color: var(--muted);
+    font-size: 15px;
+    max-width: 640px;
+    margin-bottom: 30px;
+}
+
+.center { text-align: center; }
+.center .section-intro { margin-left: auto; margin-right: auto; }
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+.card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    padding: 22px 20px;
+    border-radius: 14px;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+}
+.card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(108,124,255,0.35);
+    box-shadow: 0 10px 34px rgba(0,0,0,0.35);
+}
+
+.card h3 {
+    font-size: 15.5px;
+    margin-bottom: 8px;
+    font-weight: 650;
+}
+.card p {
+    font-size: 13.5px;
+    color: var(--muted);
+    flex-grow: 1;
+}
+.card .card-link {
+    margin-top: 16px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--accent2);
+    text-decoration: none;
+}
+.card .card-link:hover { text-decoration: underline; }
+
+/* PROCESS */
+.steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    counter-reset: step;
+}
+.step {
+    position: relative;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 26px 20px 20px;
+}
+.step-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    color: #04060a;
+    font-weight: 800;
+    font-size: 14px;
+    margin-bottom: 14px;
+}
+.step h3 { font-size: 15.5px; margin-bottom: 6px; }
+.step p { font-size: 13.5px; color: var(--muted); }
+
+/* PROOF STRIP */
+.proof-note {
+    margin-top: 26px;
+    padding: 18px 22px;
+    border: 1px dashed var(--border);
+    border-radius: 12px;
+    font-size: 13.5px;
+    color: var(--muted);
+    background: var(--panel);
+}
+
+/* STACK */
+.stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 24px;
+}
+.pill {
+    font-size: 12px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    color: var(--muted);
+    background: var(--panel);
+}
+
+/* BOOKING */
+.booking-panel {
+    margin-top: 30px;
+    padding: 4px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, rgba(108,124,255,0.55), rgba(0,212,255,0.45));
+}
+.booking-inner {
+    border-radius: 15px;
+    background: #0A0E15;
+    padding: 36px 26px 26px;
+    text-align: center;
+}
+.booking-inner h2 { margin-bottom: 8px; }
+.booking-inner > p {
+    color: var(--muted);
+    font-size: 14.5px;
+    max-width: 560px;
+    margin: 0 auto 26px;
+}
+.calendly {
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    max-width: 720px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+footer {
+    margin-top: 90px;
+    border-top: 1px solid var(--border);
+    padding: 34px 22px 44px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 12.5px;
+}
+
+/* MOBILE */
+@media(max-width: 900px){
+    .grid, .steps { grid-template-columns: 1fr; }
+    h1 { font-size: 34px; letter-spacing: -1px; }
+    h2 { font-size: 25px; }
+    .hero { padding: 68px 0 52px; }
+    .nav-links a:not(.btn) { display: none; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ============ NAV ============ -->
+<nav>
+    <div class="nav-inner">
+        <a class="nav-brand" href="#">JORDAN LACANDULA</a>
+        <div class="nav-links">
+            <a href="#capabilities">What I Install</a>
+            <a href="#demos">Live Demos</a>
+            <a href="#process">Process</a>
+            <a class="btn primary" href="#book" style="padding:9px 16px;">Book a Free Call</a>
+        </div>
+    </div>
+</nav>
+
+<div class="container">
+
+    <!-- ============ HERO ============ -->
+    <div class="hero">
+        <div class="tag">AI Automation &nbsp;·&nbsp; Serving US &amp; AU Businesses</div>
+
+        <h1>AI systems that run your <span class="grad">busywork</span> — so you can run the business.</h1>
+
+        <div class="subtitle">
+            I design and install automation that answers your customers, qualifies every
+            lead, books your appointments, and processes your documents — around the
+            clock, on production-grade infrastructure.
+        </div>
+
+        <div class="cta">
+            <a class="btn primary" href="#book">Book a Free Scoping Call →</a>
+            <a class="btn" href="#demos">See It Working ↓</a>
+        </div>
+
+        <div class="trust-row">
+            <span>Operating since 2013</span>
+            <span>Production systems, not prototypes</span>
+            <span>You own everything I build</span>
+        </div>
+    </div>
+
+    <!-- ============ WHAT I INSTALL ============ -->
+    <div class="section" id="capabilities">
+        <div class="eyebrow">What I Install</div>
+        <h2>Your repeat work, automated.</h2>
+        <p class="section-intro">
+            Every system below replaces hours of manual operations with software that
+            doesn't sleep, forget, or quit.
+        </p>
+
+        <div class="grid">
+            <div class="card">
+                <h3>Customer Support Agents</h3>
+                <p>AI agents that answer customer questions instantly, 24/7, pull from your knowledge base, and escalate edge cases to humans.</p>
+                <a class="card-link" href="/demo/support-agent">Try the live demo →</a>
+            </div>
+
+            <div class="card">
+                <h3>Lead Capture &amp; Qualification</h3>
+                <p>Every inquiry captured, qualified with structured questions, and routed into your pipeline automatically. No lead slips through.</p>
+                <a class="card-link" href="/demo/lead-agent">Try the live demo →</a>
+            </div>
+
+            <div class="card">
+                <h3>Appointment Booking</h3>
+                <p>Conversational scheduling wired straight into your calendar, with automated confirmations and reminders that kill no-shows.</p>
+                <a class="card-link" href="/demo/scheduler">Try the live demo →</a>
+            </div>
+
+            <div class="card">
+                <h3>Document Processing</h3>
+                <p>Invoices, PDFs, forms — extracted, classified, and routed automatically. Your data-entry backlog becomes someone else's problem: the machine's.</p>
+                <a class="card-link" href="/demo/document-processing">Try the live demo →</a>
+            </div>
+
+            <div class="card">
+                <h3>Content Pipelines</h3>
+                <p>Blogs, emails, and social content generated from your positioning and shipped on schedule through automated workflows.</p>
+                <a class="card-link" href="/demo/content-factory">Try the live demo →</a>
+            </div>
+
+            <div class="card">
+                <h3>Custom Workflow Automation</h3>
+                <p>If your team does it manually on repeat, it can likely be automated. n8n workflows, integrations, and internal tooling built around your exact process.</p>
+                <a class="card-link" href="#book">Discuss your workflow →</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ LIVE DEMOS ============ -->
+    <div class="section" id="demos">
+        <div class="eyebrow">Proof, Not Promises</div>
+        <h2>Don't take my word for it. Talk to them.</h2>
+        <p class="section-intro">
+            These are working agent systems, not slideware. Click in and try them like a customer would.
+        </p>
+
+        <div class="grid">
+            <div class="card">
+                <h3>AI Support Agent</h3>
+                <p>Ask it anything a customer would. It retrieves knowledge, answers, and escalates when it should.</p>
+                <a class="card-link" href="/demo/support-agent">Open demo →</a>
+            </div>
+            <div class="card">
+                <h3>Lead Qualification Agent</h3>
+                <p>Watch it capture a lead, ask qualifying questions, and route the prospect into a pipeline.</p>
+                <a class="card-link" href="/demo/lead-agent">Open demo →</a>
+            </div>
+            <div class="card">
+                <h3>Scheduling Agent</h3>
+                <p>Book an appointment conversationally — calendar integration and reminders included.</p>
+                <a class="card-link" href="/demo/scheduler">Open demo →</a>
+            </div>
+            <div class="card">
+                <h3>Content Factory</h3>
+                <p>See AI-driven workflows generate blogs, emails, and social posts on demand.</p>
+                <a class="card-link" href="/demo/content-factory">Open demo →</a>
+            </div>
+            <div class="card">
+                <h3>Document Processing</h3>
+                <p>Feed it documents. Watch it extract, classify, and route the information automatically.</p>
+                <a class="card-link" href="/demo/document-processing">Open demo →</a>
+            </div>
+            <div class="card">
+                <h3>Want one of these in your business?</h3>
+                <p>Every demo above is a starting point we tailor to your tools and process.</p>
+                <a class="card-link" href="#book">Book a scoping call →</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ PROCESS ============ -->
+    <div class="section" id="process">
+        <div class="eyebrow">How It Works</div>
+        <h2>Manual to automated in three moves.</h2>
+        <p class="section-intro">No lock-in, no black boxes. You get documentation and full ownership of everything built.</p>
+
+        <div class="steps">
+            <div class="step">
+                <div class="step-num">1</div>
+                <h3>Scope</h3>
+                <p>A free 30-minute call. We map where your business loses hours and identify what's worth automating first — honestly, even if the answer is "not much yet."</p>
+            </div>
+            <div class="step">
+                <div class="step-num">2</div>
+                <h3>Build</h3>
+                <p>I build the system and wire it into the tools you already use. You see it working against real scenarios before anything goes live.</p>
+            </div>
+            <div class="step">
+                <div class="step-num">3</div>
+                <h3>Run &amp; Hand Over</h3>
+                <p>The system goes live and stays monitored through launch. Then it's yours — documented, owned by you, running while you sleep.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ SHIPPED WORK ============ -->
+    <div class="section" id="work">
+        <div class="eyebrow">Shipped, Not Promised</div>
+        <h2>Systems already running in production.</h2>
+
+        <div class="grid" style="margin-top: 26px;">
+            <div class="card">
+                <h3>Haki — Automation Platform</h3>
+                <p>End-to-end infrastructure automating service provisioning and deployment, live at nekobiz.com.</p>
+            </div>
+            <div class="card">
+                <h3>IslaTrade — B2B Marketplace</h3>
+                <p>A production marketplace handling the full trade flow: requests for quote, supplier quoting, messaging, and shipment tracking.</p>
+            </div>
+            <div class="card">
+                <h3>Resident Agent Team</h3>
+                <p>A self-coordinating set of AI agents handling engineering, finance, and ops workloads daily — in production, not a paper concept.</p>
+            </div>
+        </div>
+
+        <div class="proof-note">
+            Building production systems since 2013 — engines, marketplaces, and the
+            automation layer that ties businesses together. The same engineering standard
+            goes into every client build.
+        </div>
+
+        <div class="stack">
+            <span class="pill">n8n</span>
+            <span class="pill">Python</span>
+            <span class="pill">TypeScript</span>
+            <span class="pill">Node.js</span>
+            <span class="pill">FastAPI</span>
+            <span class="pill">LLM Agents</span>
+            <span class="pill">REST APIs</span>
+            <span class="pill">CI/CD</span>
+            <span class="pill">PostgreSQL / SQLite</span>
+        </div>
+    </div>
+
+    <!-- ============ BOOKING ============ -->
+    <div class="section" id="book">
+        <div class="booking-panel">
+            <div class="booking-inner">
+                <div class="eyebrow">Next Step</div>
+                <h2>Book your free scoping call</h2>
+                <p>
+                    30 minutes, zero pressure. We map where your hours are going and whether
+                    automation can buy them back. If it's not a fit, I'll tell you straight.
+                </p>
+
+                <!-- BOOKING_URL: swap this data-url with the sales/discovery Calendly event link -->
+                <div class="calendly">
+                    <div class="calendly-inline-widget"
+                         data-url="https://calendly.com/keroro?hide_gdpr_banner=1&primary_color=00d4ff"
+                         style="min-width:320px;height:700px;"></div>
+                    <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Jordan Lacandula · AI Automation &amp; Systems Engineering · jordan.nekobiz.com
+</footer>
+
+</body>
+</html>
